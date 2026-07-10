@@ -1,0 +1,12 @@
+{
+  "name": "api",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Thin wrapper so Turbo can orchestrate the Go backend.",
+  "scripts": {
+    "dev": "go run ./cmd/server",
+    "build": "go build -o bin/server ./cmd/server",
+    "start": "./bin/server",
+    "lint": "go vet ./..."
+  }
+}
